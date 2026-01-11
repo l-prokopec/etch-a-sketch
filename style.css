@@ -1,0 +1,14 @@
+#grid {
+    display: flex;
+    width: 600px;
+    height: 600px;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+    border: 1px, solid;
+}
+
+.gridItem {
+    display: flex;
+    width: 15px;
+    height: 15px;
+}
