@@ -10,9 +10,12 @@ function buildGrid(countPerSide) {
 
   for (let i = 0; i < countPerSide * countPerSide; i++) {
     const cell = document.createElement("div");
-    cell.classList.add("gridItem");
+    cell.classList.add("cell");
     cell.style.width = `${cellSize}px`;
     cell.style.height = `${cellSize}px`;
+    cell.addEventListener("mouseenter", () => {
+      cell.style.backgroundColor = "black";
+    });
     grid.appendChild(cell);
   }
 }
